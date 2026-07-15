@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "LoyalSMPs-1.aternos.me",
+    "ip": "LoyalSMPs-2.aternos.me",
     "port": 31209,
-    "version": "1.20.1",
+    "version": "39722",
     "try-creative": false
   },
   "position": {
